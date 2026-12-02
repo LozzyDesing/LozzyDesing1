@@ -1,0 +1,606 @@
+
+/* GENEL AYARLAR */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #111;
+    color: #fff;
+    font-family: 'Montserrat', sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+/* ÜST MENÜ */
+
+.header {
+    width: 100%;
+    height: 90px;
+    padding: 0 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #080808;
+    border-bottom: 1px solid #292929;
+}
+
+.logo {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 33px;
+    font-weight: 900;
+    letter-spacing: 3px;
+    transition: .3s;
+}
+
+.logo:hover {
+    letter-spacing: 6px;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.navbar a {
+    color: #ccc;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    transition: .3s;
+}
+
+.navbar a:hover {
+    color: #fff;
+}
+
+
+/* ANA REKLAM ALANI */
+
+.hero {
+    min-height: 620px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    padding: 0 20px 45px;
+    background: #000 url("lozzy-logo.png") center / contain no-repeat;
+}
+
+.hero-button {
+    display: inline-block;
+    padding: 17px 32px;
+    background: white;
+    color: black;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    transition: .3s;
+}
+
+.hero-button:hover {
+    background: #aaa;
+}
+
+.hero-label {
+    color: #aaa;
+    font-size: 12px;
+    letter-spacing: 5px;
+}
+
+.hero h1 {
+    font-size: clamp(48px, 7vw, 85px);
+    line-height: 1.05;
+    font-weight: 800;
+    letter-spacing: -3px;
+    margin: 25px 0;
+}
+
+.hero p {
+    color: #ccc;
+    font-size: 14px;
+    line-height: 2;
+    margin-bottom: 30px;
+}
+
+.hero-number {
+    position: absolute;
+    right: 7%;
+    bottom: 35px;
+    color: #aaa;
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+
+/* BÖLÜM BAŞLIKLARI */
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading span {
+    color: #888;
+    font-size: 11px;
+    letter-spacing: 4px;
+}
+
+.section-heading h2 {
+    font-size: 27px;
+    letter-spacing: 4px;
+    margin-top: 12px;
+}
+
+
+/* KOLEKSİYONLAR */
+
+.collections {
+    padding: 90px 7%;
+}
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.category-card {
+    height: 440px;
+    position: relative;
+    overflow: hidden;
+    background: #222;
+}
+
+.category-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    filter: brightness(.6);
+    transition: .6s;
+}
+
+.category-card:hover img {
+    transform: scale(1.06);
+    filter: brightness(.8);
+}
+
+.category-overlay {
+    position: absolute;
+    left: 35px;
+    bottom: 35px;
+}
+
+.category-overlay span {
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: #ccc;
+}
+
+.category-overlay h3 {
+    font-size: 32px;
+    letter-spacing: 3px;
+    margin: 12px 0;
+}
+
+.category-overlay p {
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+
+/* TASARIMLAR */
+
+.design-section {
+    padding: 90px 7%;
+    background: #191919;
+}
+
+.design-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.design-card {
+    background: #101010;
+    overflow: hidden;
+}
+
+.design-card img {
+    width: 100%;
+    height: 360px;
+    object-fit: cover;
+    display: block;
+    transition: .5s;
+}
+
+.design-card:hover img {
+    transform: scale(1.04);
+}
+
+.design-info {
+    padding: 22px;
+}
+
+.design-info h3 {
+    font-size: 15px;
+    letter-spacing: 2px;
+}
+
+.design-info p {
+    font-size: 11px;
+    color: #888;
+    margin-top: 9px;
+    letter-spacing: 2px;
+}
+
+.all-designs {
+    display: block;
+    width: fit-content;
+    margin: 45px auto 0;
+    padding: 15px 30px;
+    border: 1px solid #555;
+    font-size: 12px;
+    letter-spacing: 2px;
+    transition: .3s;
+}
+
+.all-designs:hover {
+    background: white;
+    color: black;
+}
+
+
+/* ÜRÜN KARTLARI */
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.product-card {
+    background: #101010;
+    overflow: hidden;
+}
+
+.product-card img {
+    width: 100%;
+    height: 360px;
+    object-fit: contain;
+    display: block;
+    background: #191919;
+}
+
+.product-info {
+    padding: 22px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.product-info span {
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+.product-info a {
+    font-size: 10px;
+    letter-spacing: 1px;
+    border-bottom: 1px solid white;
+    padding-bottom: 5px;
+}
+
+
+/* MARKA TANITIMI */
+
+.brand-section {
+    text-align: center;
+    padding: 110px 7%;
+    background: #101010;
+}
+
+.brand-section span {
+    color: #888;
+    font-size: 11px;
+    letter-spacing: 4px;
+}
+
+.brand-section h2 {
+    font-size: clamp(42px, 6vw, 70px);
+    line-height: 1.1;
+    margin: 25px 0;
+    letter-spacing: -2px;
+}
+
+.brand-section p {
+    color: #aaa;
+    font-size: 13px;
+    margin-bottom: 30px;
+}
+
+.brand-section a {
+    font-size: 12px;
+    letter-spacing: 2px;
+    border-bottom: 1px solid white;
+    padding-bottom: 8px;
+}
+
+
+/* ALT BİLGİ */
+
+.footer {
+    background: #080808;
+    text-align: center;
+    padding: 65px 7% 30px;
+}
+
+.footer-logo {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 35px;
+    font-weight: 900;
+    letter-spacing: 4px;
+}
+
+.footer > p {
+    color: #888;
+    font-size: 11px;
+    letter-spacing: 3px;
+    margin-top: 15px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin: 35px 0;
+}
+
+.footer-links a {
+    font-size: 11px;
+    color: #aaa;
+    transition: .3s;
+}
+
+.footer-links a:hover {
+    color: white;
+}
+
+.instagram-link {
+    display: inline-block;
+    color: white;
+    font-size: 12px;
+    letter-spacing: 2px;
+    border: 1px solid #555;
+    padding: 14px 25px;
+    transition: .3s;
+}
+
+.instagram-link:hover {
+    background: white;
+    color: black;
+}
+
+.copyright {
+    color: #666;
+    font-size: 10px;
+    margin-top: 45px;
+    letter-spacing: 1px;
+}
+
+
+/* HAKKIMIZDA SAYFASI */
+
+.about-hero {
+    min-height: 350px;
+    background: #080808;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 50px 20px;
+    border-bottom: 1px solid #292929;
+}
+
+.about-hero span {
+    color: #999;
+    font-size: 12px;
+    letter-spacing: 5px;
+    margin-bottom: 25px;
+}
+
+.about-hero h1 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 55px;
+    letter-spacing: 5px;
+    margin: 0;
+}
+
+.about-hero p {
+    color: #aaa;
+    font-size: 14px;
+    margin-top: 20px;
+}
+
+.about-content {
+    max-width: 1000px;
+    margin: auto;
+    padding: 80px 30px;
+}
+
+.about-block {
+    padding: 40px 0;
+    border-bottom: 1px solid #333;
+}
+
+.about-number {
+    color: #888;
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+.about-block h2 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 27px;
+    margin: 20px 0;
+}
+
+.about-block p {
+    color: #aaa;
+    line-height: 2;
+    max-width: 750px;
+    font-size: 14px;
+}
+
+.about-bottom {
+    background: #080808;
+    text-align: center;
+    padding: 90px 20px;
+    border-top: 1px solid #292929;
+}
+
+.about-bottom h2 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 30px;
+    letter-spacing: 3px;
+}
+
+.about-bottom p {
+    color: #999;
+    margin: 20px 0 30px;
+}
+
+.about-bottom a {
+    display: inline-block;
+    padding: 15px 30px;
+    background: white;
+    color: black;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.about-bottom a:hover {
+    background: #aaa;
+}
+
+
+/* TELEFON UYUMLULUĞU */
+
+@media (max-width: 750px) {
+
+    .header {
+        height: auto;
+        padding: 25px 5%;
+        flex-direction: column;
+        gap: 22px;
+    }
+
+    .navbar {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 17px;
+    }
+
+    .navbar a {
+        font-size: 10px;
+    }
+
+    .hero {
+        min-height: 480px;
+        padding: 8% 6%;
+    }
+
+    .hero h1 {
+        font-size: 48px;
+    }
+
+    .category-grid,
+    .design-grid,
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .category-card {
+        height: 350px;
+    }
+
+    .design-card img {
+        height: 400px;
+    }
+
+    .product-card img {
+        height: 350px;
+    }
+
+    .collections,
+    .design-section {
+        padding: 65px 5%;
+    }
+
+    .section-heading h2 {
+        font-size: 21px;
+    }
+
+    .footer-links {
+        gap: 18px;
+    }
+
+    .about-hero h1 {
+        font-size: 34px;
+    }
+
+    .about-block h2 {
+        font-size: 22px;
+    }
+
+    .about-bottom h2 {
+        font-size: 22px;
+    }
+}
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    width: 100%;
+}
+
+.category-card {
+    width: 100%;
+    height: 440px;
+    position: relative;
+    overflow: hidden;
+}
+
+.category-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+@media (max-width: 750px) {
+    .category-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .category-card {
+        height: 350px;
+    }
+}

@@ -736,3 +736,395 @@ a {
         padding: 75px 7%;
     }
 }
+
+/* ================================
+   LOZZY PRODUCTS PAGE
+================================ */
+
+.products-header {
+    min-height: 85px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #080808;
+    border-bottom: 1px solid #222;
+}
+
+.products-header .logo {
+    color: #fff;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 27px;
+    font-weight: 900;
+    text-decoration: none;
+}
+
+.products-header .logo span {
+    color: #777;
+}
+
+.products-header nav {
+    display: flex;
+    gap: 30px;
+}
+
+.products-header nav a {
+    color: #aaa;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    transition: .3s;
+}
+
+.products-header nav a:hover,
+.products-header nav a.active {
+    color: #fff;
+}
+
+/* HERO */
+
+.products-hero {
+    min-height: 430px;
+    padding: 100px 8%;
+    background: #0d0d0d;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border-bottom: 1px solid #252525;
+}
+
+.products-hero > span,
+.section-heading > span,
+.products-instagram > span {
+    color: #777;
+    font-size: 11px;
+    letter-spacing: 4px;
+    font-weight: 700;
+}
+
+.products-hero h1 {
+    color: #fff;
+    font-family: 'Orbitron', sans-serif;
+    font-size: clamp(38px, 7vw, 85px);
+    margin: 25px 0;
+}
+
+.products-hero h1 span {
+    color: #777;
+}
+
+.products-hero p {
+    color: #aaa;
+    font-size: 14px;
+    line-height: 1.8;
+    max-width: 450px;
+}
+
+.products-hero .hero-line {
+    width: 70px;
+    height: 2px;
+    background: #fff;
+    margin: 30px 0 20px;
+}
+
+.products-hero small {
+    color: #666;
+    letter-spacing: 2px;
+    font-size: 10px;
+}
+
+/* SECTION HEADINGS */
+
+.products-categories,
+.product-collection {
+    padding: 100px 8%;
+    background: #080808;
+}
+
+.section-heading {
+    margin-bottom: 45px;
+}
+
+.section-heading h2 {
+    color: #fff;
+    font-family: 'Orbitron', sans-serif;
+    font-size: clamp(25px, 4vw, 42px);
+    margin: 15px 0;
+}
+
+.section-heading p {
+    color: #888;
+    font-size: 13px;
+}
+
+/* CATEGORY CARDS */
+
+.products-category-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.products-category-card {
+    min-height: 220px;
+    padding: 35px;
+    background: #141414;
+    border: 1px solid #292929;
+    color: white;
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: .3s;
+}
+
+.products-category-card:hover {
+    background: #202020;
+    border-color: #777;
+    transform: translateY(-5px);
+}
+
+.category-number {
+    color: #555;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 35px;
+}
+
+.products-category-card span {
+    color: #777;
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+.products-category-card h3 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 25px;
+    margin: 12px 0;
+}
+
+.products-category-card p {
+    color: #aaa;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+/* DESIGN CARDS */
+
+.product-collection {
+    border-top: 1px solid #222;
+}
+
+.product-design-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.product-design-card {
+    background: #111;
+    border: 1px solid #252525;
+    overflow: hidden;
+    transition: .3s;
+}
+
+.product-design-card:hover {
+    border-color: #666;
+    transform: translateY(-5px);
+}
+
+.product-image {
+    position: relative;
+    background: #171717;
+    overflow: hidden;
+}
+
+.product-image img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+    transition: .5s;
+}
+
+.product-design-card:hover .product-image img {
+    transform: scale(1.04);
+}
+
+.design-tag {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: #080808;
+    color: #fff;
+    padding: 9px 13px;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+.product-details {
+    padding: 25px;
+}
+
+.product-details span {
+    color: #777;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.product-details h3 {
+    color: #fff;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 19px;
+    margin: 13px 0;
+}
+
+.product-details p {
+    color: #888;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+/* EMPTY COLLECTION */
+
+.empty-collection {
+    min-height: 300px;
+    background: #111;
+    border: 1px solid #252525;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 30px;
+}
+
+.empty-collection span {
+    color: #777;
+    font-size: 10px;
+    letter-spacing: 4px;
+}
+
+.empty-collection h3 {
+    color: #fff;
+    font-family: 'Orbitron', sans-serif;
+    font-size: clamp(25px, 5vw, 45px);
+    line-height: 1.4;
+    margin: 20px 0;
+}
+
+.empty-collection p {
+    color: #888;
+    font-size: 12px;
+}
+
+/* INSTAGRAM */
+
+.products-instagram {
+    padding: 100px 8%;
+    text-align: center;
+    background: #121212;
+    border-top: 1px solid #292929;
+}
+
+.products-instagram h2 {
+    color: #fff;
+    font-family: 'Orbitron', sans-serif;
+    font-size: clamp(35px, 6vw, 65px);
+    line-height: 1.3;
+    margin: 25px 0;
+}
+
+.products-instagram p {
+    color: #999;
+    font-size: 13px;
+    margin-bottom: 35px;
+}
+
+.products-instagram a {
+    display: inline-block;
+    color: #080808;
+    background: #fff;
+    padding: 16px 30px;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.products-instagram a:hover {
+    background: #aaa;
+}
+
+/* FOOTER */
+
+.products-footer {
+    min-height: 100px;
+    padding: 30px 8%;
+    background: #050505;
+    border-top: 1px solid #222;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.products-footer .footer-logo {
+    color: #fff;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 22px;
+    font-weight: 900;
+    text-decoration: none;
+}
+
+.products-footer p,
+.products-footer > a:last-child {
+    color: #777;
+    font-size: 10px;
+    letter-spacing: 1px;
+    text-decoration: none;
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+    .products-header {
+        padding: 20px 5%;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .products-header nav {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .products-header nav a {
+        font-size: 10px;
+    }
+
+    .products-hero {
+        min-height: 350px;
+        padding: 70px 6%;
+    }
+
+    .products-categories,
+    .product-collection {
+        padding: 70px 6%;
+    }
+
+    .products-category-grid,
+    .product-design-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .products-category-card {
+        min-height: 190px;
+    }
+
+    .products-footer {
+        flex-direction: column;
+        text-align: center;
+    }
+}
